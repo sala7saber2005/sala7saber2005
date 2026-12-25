@@ -2,7 +2,7 @@
 
 **Machine Learning & Deep Learning | Computer Vision**
 
-Third-year undergraduate student specializing in **Machine Learning**, **Deep Learning**, and **Computer Vision**. Focused on developing image understanding and medical segmentation models and serving them through clean, reliable REST APIs.
+Third-year undergraduate student specializing in **Machine Learning**, **Deep Learning**, and **Computer Vision**. Focused on developing image understanding and medical segmentation systems and serving them through clean, reliable Python applications and REST APIs.
 
 Currently seeking **Machine Learning / Computer Vision Internship** opportunities.
 
@@ -12,13 +12,13 @@ Currently seeking **Machine Learning / Computer Vision Internship** opportunitie
 
 | Domain | Technologies & Focus Areas |
 | :--- | :--- |
-| **AI & Computer Vision** | Machine Learning, Deep Learning, Computer Vision, Image Segmentation |
+| **AI & Computer Vision** | Machine Learning, Deep Learning, Computer Vision, Image Segmentation (U-Net, OpenCV, NumPy) |
 | **Programming Languages** | Python, Java |
-| **Model Serving & APIs** | FastAPI, RESTful APIs |
-| **Tools & Version Control** | Git, GitHub |
+| **Model Serving & Apps** | FastAPI, RESTful APIs, Gradio |
+| **Tools & Version Control** | Git, GitHub, PyTest |
 
 ---
 
-### Projects
+### Featured Projects
 
-- **Polyp Segmentation** — Deep learning pipeline for automated polyp segmentation in medical imaging *(repository setup in progress)*.
+- **[Polyp Segmentation](https://github.com/sala7saber2005/Polyp-Segmentation)** — End-to-end colorectal polyp segmentation system on Kvasir-SEG and CVC-ClinicDB benchmarking classical digital image processing pipelines (23 first-principles NumPy implementations) against pixel-level logistic regression and a custom 4-stage U-Net (**0.756 mean IoU / 0.834 Dice**), complete with an interactive Gradio diagnostic dashboard and IEEE technical report.
